@@ -1,5 +1,8 @@
-<section>
-  <header>
-    <h1>Souve</h1>
-  </header>
-</section>
+@if(ismobile|async){
+  <mat-toolbar>
+    <button matIconButton class="example-icon" aria-label="Example icon-button with menu icon">
+      <mat-icon>menu</mat-icon>
+    </button>
+    <span>Souve</span>
+  </mat-toolbar>
+}
