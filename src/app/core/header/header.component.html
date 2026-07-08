@@ -1,0 +1,34 @@
+@if (ismobile | async) {
+  <mat-toolbar>
+    <button matIconButton class="example-icon" (click)="open()">
+      <mat-icon>menu</mat-icon>
+    </button>
+    <span>Souve</span>
+  </mat-toolbar>
+} @else {
+  <header>
+    <div class="logo-color"></div>
+    <h1>Souve</h1>
+    <div class="nav-header">
+      <ul class="menu">
+        <li>
+          <a routerLink="/home" routerLinkActive="active"> HOME </a>
+        </li>
+        <li>
+          <a routerLink="/ourstory" routerLinkActive="active">OUR STORY</a>
+        </li>
+        <li>
+          <a routerLink="/destinations" routerLinkActive="active">DESTINATIONS</a>
+        </li>
+        <li>
+          <a routerLink="/curated" routerLinkActive="active">CURATED COLLECTIONS</a>
+        </li>
+        <li>
+          <a routerLink="/experiences" routerLinkActive="active">EXPERIENCES IMPACT</a>
+        </li>
+        <li>PHILANTHROPHY</li>
+        <li>PARTNERSHIPS</li>
+      </ul>
+    </div>
+  </header>
+}

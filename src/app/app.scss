@@ -1,0 +1,26 @@
+.drawer-list {
+  width: 235px;
+  background-color: #fff;
+}
+
+.drawer-container {
+  flex: 1;
+  height: 100%;
+  margin-top: 0 !important;
+}
+
+.what img {
+  border-radius: 50%;
+  width: 20%;
+  position: absolute;
+  bottom: 0;
+  right: 15px;
+  z-index: 999;
+}
+
+@media screen and (min-width: 1024px) {
+  .what img {
+    bottom: 30px;
+    width: 3%;
+  }
+ }

@@ -1,0 +1,32 @@
+<section class="main">
+  <app-header [ismobile]="ismobile" (openClose)="openMenu()" />
+
+  @if(ismobile|async) {
+    <mat-drawer-container class="drawer-container">
+
+      <mat-drawer
+        #drawer
+        mode="side"
+        class="drawer-list"
+        [opened]="open"
+        disableClose>
+        <app-menu />
+      </mat-drawer>
+
+    <mat-drawer-content>
+      <router-outlet></router-outlet>
+    </mat-drawer-content>
+  </mat-drawer-container>
+  }@else {
+    <router-outlet></router-outlet>
+  }
+
+  <div class="what">
+    <a
+      href="https://api.whatsapp.com/send/?phone=5521987682750&text&type=phone_number&app_absent=0"
+      target="_blank">
+      <img src="assets/what.jpg">
+    </a>
+  </div>
+</section>
+
